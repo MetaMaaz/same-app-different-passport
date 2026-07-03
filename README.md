@@ -43,3 +43,7 @@ The same company treats you exactly as well as its least-avoidable regulator dem
 ---
 
 *No cookies, no trackers, no analytics. This page about privacy law is not subject to any of it, because it collects nothing.*
+
+## License
+
+MIT — see [LICENSE](LICENSE).
